@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Cadastro de Usuário</title>
+
+  <style>
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      max-width: 800px;
+      margin: 24px auto;
+    }
+
+    form {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    input,
+    button {
+      padding: 8px;
+    }
+
+    table {
+      border-collapse: collapse;
+      margin-top: 16px;
+      width: 100%;
+    }
+
+    th,
+    td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: center;
+    }
+
+    #mediaPeso {
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    .erro {
+      color: #b00020;
+      margin-top: 8px;
+    }
+
+    .ok {
+      color: #0a7a0a;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Cadastro</h2>
+
+  <form id="formUsuario" autocomplete="off">
+    <input type="text" id="nome" placeholder="Nome" required />
+    <input type="number" id="idade" placeholder="Idade" />
+    <input type="text" id="peso" placeholder="Peso (ex: 72.5)" required />
+    <input type="text" id="altura" placeholder="Altura (ex: 1.75)" />
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <table id="tabelaUsuarios">
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Idade</th>
+        <th>Peso</th>
+        <th>Altura</th>
+        <th>IMC</th>
+        <th>Categoria</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <p id="mediaPeso">Média de peso: 0.00</p>
+
+  <div id="msg" aria-live="polite"></div>
+  <script src="./js/projeto.js"></script>
+</body>
+
+</html>
